@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lavender_light"
+    android:padding="24dp"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <!-- Card container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_patient_card"
+        android:padding="24dp"
+        android:elevation="4dp">
+
+        <!-- Title -->
+        <TextView
+            android:text="Admin Login"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="@color/lavender_text_dark"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:padding="10dp"
+            android:background="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- PIN -->
+        <EditText
+            android:id="@+id/etPin"
+            android:hint="PIN"
+            android:inputType="numberPassword"
+            android:padding="10dp"
+            android:layout_marginTop="16dp"
+            android:background="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Log In button -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:text="Log In"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_primary_button"
+            android:textColor="@android:color/white"
+            android:textAllCaps="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+
+</LinearLayout>

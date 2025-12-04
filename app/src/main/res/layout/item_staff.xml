@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:background="@color/teal_background">
+
+    <!-- Card for one staff row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_patient_card"
+        android:padding="16dp">
+
+        <!-- Staff name -->
+        <TextView
+            android:id="@+id/tvStaffName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Staff Name"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/teal_text_dark" />
+
+        <!-- Staff role (e.g. Nurse, Doctor) -->
+        <TextView
+            android:id="@+id/tvStaffRole"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Role: Nurse"
+            android:textSize="14sp"
+            android:textColor="@color/teal_primary_dark" />
+    </LinearLayout>
+
+</LinearLayout>

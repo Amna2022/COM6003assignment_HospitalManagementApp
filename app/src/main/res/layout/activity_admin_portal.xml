@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lavender_light">
+
+    <!-- Card for adding staff -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_patient_card"
+        android:padding="24dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:text="Admin Portal"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="@color/lavender_text_dark"
+            android:layout_marginBottom="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etStaffName"
+            android:hint="Staff full name"
+            android:background="@color/white"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etStaffEmail"
+            android:hint="Staff email"
+            android:inputType="textEmailAddress"
+            android:layout_marginTop="8dp"
+            android:background="@color/white"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etStaffPin"
+            android:hint="Admin PIN"
+            android:inputType="numberPassword"
+            android:layout_marginTop="8dp"
+            android:background="@color/white"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btnAddStaff"
+            android:text="Add Staff"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_primary_button"
+            android:textColor="@android:color/white"
+            android:textAllCaps="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+
+    <!-- Staff list title -->
+    <TextView
+        android:text="All Staff"
+        android:textStyle="bold"
+        android:textColor="@color/lavender_text_dark"
+        android:layout_marginTop="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Staff list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvStaffList"
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

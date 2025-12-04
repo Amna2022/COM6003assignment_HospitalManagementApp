@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lavender_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Card container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_patient_card"
+            android:padding="24dp"
+            android:elevation="4dp">
+
+            <!-- Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Appointments"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/lavender_text_dark"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Date -->
+            <EditText
+                android:id="@+id/etAppointmentDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Date"
+                android:inputType="date"
+                android:background="@color/white"
+                android:padding="10dp" />
+
+            <!-- Time -->
+            <EditText
+                android:id="@+id/etAppointmentTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="Time"
+                android:inputType="time"
+                android:background="@color/white"
+                android:padding="10dp" />
+
+            <!-- Notes -->
+            <EditText
+                android:id="@+id/etAppointmentNotes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="Notes"
+                android:inputType="textMultiLine"
+                android:minLines="2"
+                android:background="@color/white"
+                android:padding="10dp" />
+
+            <!-- Save button -->
+            <Button
+                android:id="@+id/btnSaveAppointment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Save Appointment"
+                android:background="@drawable/bg_primary_button"
+                android:textColor="@android:color/white"
+                android:textAllCaps="false" />
+            <TextView
+                android:id="@+id/tvAppointmentList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Appointments will appear here."
+                android:textColor="@color/lavender_text_dark" />
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

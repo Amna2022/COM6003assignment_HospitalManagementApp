@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lavender_light"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Patient info card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_patient_card"
+            android:padding="24dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:id="@+id/tvPatientName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Patient Name"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/lavender_text_dark" />
+
+            <TextView
+                android:id="@+id/tvPatientAge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Age: 0"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tvPatientNhs"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="NHS: 0000000000"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/btnRecordVitalsForPatient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Record Vital Signs"
+                android:background="@drawable/bg_primary_button"
+                android:textColor="@android:color/white"
+                android:textAllCaps="false" />
+
+        </LinearLayout>
+
+        <!-- Vital signs history title -->
+        <TextView
+            android:id="@+id/tvVitalHistoryTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Vital Signs History"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/lavender_text_dark" />
+
+        <!-- Vital signs history text -->
+        <TextView
+            android:id="@+id/tvVitalHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="No vital signs recorded yet."
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+</ScrollView>

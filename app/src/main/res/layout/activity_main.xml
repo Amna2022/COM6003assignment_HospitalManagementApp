@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/teal_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header Card with logo + CARE connect -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_patient_card"
+            android:padding="20dp"
+            android:elevation="4dp">
+
+            <!-- Circle logo with CC -->
+            <FrameLayout
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_care_logo_circle"
+                android:layout_gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tvLogoInitials"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:text="CC"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/white" />
+            </FrameLayout>
+
+            <!-- Space between logo and text -->
+            <View
+                android:layout_width="16dp"
+                android:layout_height="match_parent" />
+
+            <!-- Text block (CARE + connect + subtitle) -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="1">
+
+                <!-- CARE connect line -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <!-- CARE main word -->
+                    <TextView
+                        android:id="@+id/tvCareMain"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="CARE"
+                        android:textSize="36sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/teal_text_dark"
+                        android:letterSpacing="0.05" />
+
+                    <!-- connect styled word -->
+                    <TextView
+                        android:id="@+id/tvCareSub"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="connect"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#A78BFA"
+                        android:layout_marginLeft="6dp"
+                        android:letterSpacing="0.12"
+                        android:fontFamily="sans-serif-medium"
+                        android:translationY="6dp" />
+
+
+                </LinearLayout>
+
+                <!-- Subtitle -->
+                <TextView
+                    android:id="@+id/tvWelcomeSubtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Smart And Secure "
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/teal_text_dark" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Spacing -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp" />
+
+        <!-- Patient Actions Title -->
+        <TextView
+            android:id="@+id/tvSectionPatient"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Patient Actions"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/teal_text_dark"
+            android:layout_marginBottom="8dp" />
+
+        <!-- PATIENT ACTION BUTTONS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnRegisterPatient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Register New Patient"
+                android:background="@drawable/bg_primary_button"
+                android:backgroundTint="@null"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="8dp" />
+
+            <Button
+                android:id="@+id/btnOpenEhr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Open EHR"
+                android:background="@drawable/bg_primary_button"
+                android:backgroundTint="@null"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="8dp" />
+
+            <Button
+                android:id="@+id/btnRecordVitals"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Record Vital Signs"
+                android:background="@drawable/bg_primary_button"
+                android:backgroundTint="@null"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="8dp" />
+
+            <Button
+                android:id="@+id/btnAppointments"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Appointments"
+                android:background="@drawable/bg_primary_button"
+                android:backgroundTint="@null"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <!-- Spacing -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="24dp" />
+
+        <!-- Admin Actions Title -->
+        <TextView
+            android:id="@+id/tvSectionAdmin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Admin Actions"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/teal_text_dark"
+            android:layout_marginBottom="8dp" />
+
+        <!-- ADMIN BUTTONS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnAdminLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Admin Login / Portal"
+                android:background="@drawable/bg_primary_button"
+                android:backgroundTint="@null"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="8dp" />
+
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Logout"
+                android:background="@drawable/bg_primary_button"
+                android:backgroundTint="@null"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

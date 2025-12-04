@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lavender_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Card container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_patient_card"
+            android:padding="24dp"
+            android:elevation="4dp">
+
+            <!-- Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Record Vital Signs"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/lavender_text_dark"
+                android:layout_marginBottom="24dp"
+                android:layout_gravity="center_horizontal" />
+
+            <!-- Patient NHS -->
+            <EditText
+                android:id="@+id/edtPatientNhs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Patient NHS (10 digits)"
+                android:inputType="number"
+                android:background="@color/white"
+                android:padding="10dp" />
+
+            <!-- Temperature -->
+            <EditText
+                android:id="@+id/edtTemp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Temperature (°C)"
+                android:inputType="numberDecimal"
+                android:layout_marginTop="16dp"
+                android:background="@color/white"
+                android:padding="10dp" />
+
+            <!-- Heart rate -->
+            <EditText
+                android:id="@+id/edtHeartRate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Heart rate (bpm)"
+                android:inputType="number"
+                android:layout_marginTop="16dp"
+                android:background="@color/white"
+                android:padding="10dp" />
+
+            <!-- Blood pressure -->
+            <EditText
+                android:id="@+id/edtBP"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Blood pressure (e.g. 120/80)"
+                android:inputType="text"
+                android:layout_marginTop="16dp"
+                android:background="@color/white"
+                android:padding="10dp" />
+
+            <!-- Button -->
+            <Button
+                android:id="@+id/btnSubmitVitals"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Submit Vital Signs"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/bg_primary_button"
+                android:textColor="@android:color/white"
+                android:textAllCaps="false" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,25 @@
+<resources>
+
+    <!-- Main teal color -->
+    <color name="teal_primary">#008C95</color>
+
+    <!-- Dark teal -->
+    <color name="teal_primary_dark">#006D73</color>
+
+    <!-- Highlight color -->
+    <color name="teal_accent">#44F0D0</color>
+
+    <!-- Light screen background -->
+    <color name="teal_background">#E9FFFF</color>
+
+    <!-- Dark text color -->
+    <color name="teal_text_dark">#03373B</color>
+
+    <!-- White color -->
+    <color name="white">#FFFFFF</color>
+
+    <!-- Old names mapped to new theme -->
+    <color name="lavender_light">@color/teal_background</color>
+    <color name="lavender_text_dark">@color/teal_text_dark</color>
+
+</resources>

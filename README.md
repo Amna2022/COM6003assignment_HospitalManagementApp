@@ -3,23 +3,8 @@ A secure, lightweight, and easy-to-use Android mobile application designed to he
 
 ---
 
-##  Table of Contents
-1. Overview  
-2. Features  
-3. Screenshots  
-4. Technical Architecture  
-5. Database Structure  
-6. Security Features  
-7. How to Install & Run  
-8. Project Structure  
-9. Future Improvements  
-10. GitHub Repository  
-11. AI Declaration  
-12. Author  
 
----
-
-#  1. Overview
+#   Overview
 Care Connect is an Android-based hospital management system developed for the  
 **COM6003 – Secure Development and Deployment** module 
 
@@ -36,7 +21,7 @@ The goal was to build a clean and functional app while applying secure coding pr
 
 ---
 
-#  2. Main Features
+#   Main Features
 
 ###  Patient Management
 - Register new patients  
@@ -64,28 +49,28 @@ The goal was to build a clean and functional app while applying secure coding pr
 
 ---
 
-#  3. Screenshots
+#   Screenshots
 
 
 
 Example:
 
-![Login](screenshots/Screenshot_2025-12-04_200349.png)  
-![Biometric](screenshots/Screenshot_2025-12-04_200404.png)  
-![Registration](screenshots/Screenshot_2025-12-04_203123.png)  
-![Patient List](screenshots/Screenshot_2025-12-04_203240.png)
-![EHR Screen](screenshots/Screenshot_2025-12-04_203314.png)
-![Vital Signs Entry](screenshots/Screenshot_2025-12-04_203647.png)
-![Appointment Screen](screenshots/Screenshot_2025-12-04_203423.png)
-![System Screen 1](screenshots/Screenshot_2025-12-04_203518.png)
-![System Screen 2](screenshots/Screenshot_2025-12-04_203559.png)
-![System Screen 3](screenshots/Screenshot_2025-12-04_203614.png)
+!(screenshots/Screenshot_2025-12-04_200349.png)  
+!(screenshots/Screenshot_2025-12-04_200404.png)  
+!(screenshots/Screenshot_2025-12-04_203123.png)  
+!(screenshots/Screenshot_2025-12-04_203240.png)
+!(screenshots/Screenshot_2025-12-04_203314.png)
+!(screenshots/Screenshot_2025-12-04_203647.png)
+!(screenshots/Screenshot_2025-12-04_203423.png)
+!(screenshots/Screenshot_2025-12-04_203518.png)
+!(screenshots/Screenshot_2025-12-04_203559.png)
+!(screenshots/Screenshot_2025-12-04_203614.png)
 
 
 
 ---
 
-#  4. Technical Architecture
+#   Technical Architecture
 
 ###  Language:  
 Java
@@ -100,7 +85,7 @@ Activity-based + DAO pattern
 
 ---
 
-#  5. Database Structure (Room)
+#   Database Structure (Room)
 
 ### **Patient Entity**
 | Field | Type |
@@ -130,7 +115,7 @@ Activity-based + DAO pattern
 
 ---
 
-#  6. Security Features
+#   Security Features
 
 - Parameterised SQL queries  
 - Biometric authentication (Fingerprint)  
@@ -140,7 +125,7 @@ Activity-based + DAO pattern
 
 ---
 
-#  7. How to Install & Run
+#   How to Install & Run
 
 Clone the repo:
 ```
@@ -160,7 +145,7 @@ To test fingerprint:
 
 ---
 
-#  8. Project Structure
+#   Project Structure
 
 ```
 app/
@@ -181,7 +166,7 @@ app/
 
 ---
 
-#  9. Future Improvements
+#   Future Improvements
 
 - Encrypt patient data  
 - Role-based access  
@@ -192,20 +177,20 @@ app/
 
 ---
 
-#  10. GitHub Repository
+#   GitHub Repository
 
  **https://github.com/Amna2022/COM6003assignment_HospitalManagementApp**
 
 ---
 
-#  11. AI Declaration
+#   AI Declaration
 
 AI was used only to help understand Android concepts and organise explanations.  
 All coding and implementation were completed by me.
 
 ---
 
-#  12. Author
+#   Author
 
 **Amna Ibrahim**  
 Leeds Trinity University  
